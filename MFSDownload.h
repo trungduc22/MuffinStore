@@ -1,5 +1,7 @@
 #import <Foundation/Foundation.h>
 
+NS_ASSUME_NONNULL_BEGIN
+
 typedef void (^MFSDownloadCompletion)(BOOL started, NSString * _Nullable errorMessage);
 
 #ifdef __cplusplus
@@ -11,3 +13,5 @@ void MFSSubmitAppStoreDownload(long long appId, long long versionId, MFSDownload
 #ifdef __cplusplus
 }
 #endif
+
+NS_ASSUME_NONNULL_END
