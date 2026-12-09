@@ -5,7 +5,7 @@
     <key>platform-application</key>
 	<true/>
 	<key>application-identifier</key>
-    <string>dev.mineek.muffinstore</string>
+	<string>dev.trungduc22.muffinstore</string>
 	<key>com.apple.CommCenter.fine-grained</key>
 	<array>
 		<string>data-allowed-write</string>
@@ -45,10 +45,6 @@
 	<key>com.apple.security.exception.files.absolute-path.read-write</key>
 	<array>
 		<string>/</string>
-	</array>
-	<key>com.apple.CommCenter.fine-grained</key>
-	<array>
-		<string>data-allowed-write</string>
 	</array>
 </dict>
 </plist>

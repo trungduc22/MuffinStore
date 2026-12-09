@@ -1,8 +1,9 @@
-Package: dev.mineek.muffinstore
-Name: MuffinStore
-Version: 0.0.1
+Package: dev.trungduc22.muffinstore
+Name: MuffinStore++
+Version: 1.4.0
 Architecture: iphoneos-arm
-Description: An awesome application!
-Maintainer: Mineek
-Author: Mineek
+Depends: firmware (>= 10.0)
+Description: Open-source App Store version downgrader for iOS 10+ rootful jailbreaks with 4-server Version ID fallback. Forked from mineek/MuffinStore.
+Maintainer: trungduc22
+Author: Mineek & trungduc22
 Section: Utilities

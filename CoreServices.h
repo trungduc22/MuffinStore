@@ -1,6 +1,6 @@
 extern NSString *LSInstallTypeKey;
 
-@interface LSBundleProxy
+@interface LSBundleProxy : NSObject
 @property (nonatomic,readonly) NSString * bundleIdentifier;
 @property (nonatomic) NSURL* dataContainerURL;
 @property (nonatomic,readonly) NSURL* bundleContainerURL;
